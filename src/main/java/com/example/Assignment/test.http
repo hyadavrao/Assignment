@@ -1,0 +1,5 @@
+POST http://localhost:8080/shelf/123
+Content-Type: application/json
+{
+"name": "Test Shelf"
+}
